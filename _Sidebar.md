@@ -4,7 +4,7 @@
 - [Installation](./Installation)
   - [Installing PASV with Docker](./Installing-PASV-with-Docker)
   - [Installing PASV from Source](./Installing-PASV-from-Source)
-- [Using PASV](./CLI-Usage)
+- [Using PASV Command Line Interface](./CLI-Usage)
   - [A Simple Example](./A-Simple-Example)
   - [Passing Arguments to the MSA Software](./Passing-Arguments-to-the-MSA-Software)
   - [Using Other MSA Software](./Using-Other-MSA-Software)
