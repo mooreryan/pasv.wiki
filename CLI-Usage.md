@@ -24,6 +24,12 @@ A simple example
 
 See [this page](https://github.com/mooreryan/pasv/wiki/A-Simple-Example) for a simple example.
 
+Passing args to the MSA software
+--------------------------------
+
+See [Passing Arguments to the MSA Software](https://github.com/mooreryan/pasv/wiki/Passing-Arguments-to-the-MSA-Software).
+
+
 Usage Notes
 -----------
 
