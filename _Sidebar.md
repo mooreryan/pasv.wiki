@@ -8,4 +8,5 @@
   - [A Simple Example](./A-Simple-Example)
   - [Passing Arguments to the MSA Software](./Passing-Arguments-to-the-MSA-Software)
   - [Using Other MSA Software](./Using-Other-MSA-Software)
+- [Picking Good Reference Sequences](./Picking-Good-Reference-Sequences)
 - [Bibliography](./Bibliography)
