@@ -4,7 +4,7 @@ You will need to ensure you have a working Ruby interpreter and all of the depen
 
 ### Alignment software
 
-You need to have some kind of multiple sequence alignment (MSA) software installed somewhere on your path. PASV supports [Clustal Omega](http://www.clustal.org/omega/) and [MAAFT](https://mafft.cbrc.jp/alignment/software/) out of the box, but any MSA software will work as long as it is on your path.
+You need to have some kind of multiple sequence alignment (MSA) software installed somewhere on your path. PASV supports [Clustal Omega](http://www.clustal.org/omega/) and [MAAFT](https://mafft.cbrc.jp/alignment/software/) out of the box, but any MSA software will work as long as it is on your [path](https://en.wikipedia.org/wiki/PATH_(variable)).
 
 ### Ruby stuff
 
