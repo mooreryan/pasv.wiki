@@ -29,6 +29,10 @@ Passing args to the MSA software
 
 See [Passing Arguments to the MSA Software](https://github.com/mooreryan/pasv/wiki/Passing-Arguments-to-the-MSA-Software).
 
+Using other MSA software with PASV
+----------------------------------
+
+See [this wiki page](https://github.com/mooreryan/pasv/wiki/Using-Other-MSA-Software).
 
 Usage Notes
 -----------
