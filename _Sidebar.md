@@ -6,4 +6,5 @@
   - [Installing PASV from Source](./Installing-PASV-from-Source)
 - [Using PASV](./CLI-Usage)
   - [A Simple Example](./A-Simple-Example)
+  - [Passing Arguments to the MSA Software](./Passing-Arguments-to-the-MSA-Software)
 - [References](./References)
