@@ -18,8 +18,14 @@
       437 439 441 462
 ```
 
-  Usage Notes
-  -----------
+
+A simple example
+----------------
+
+See [this page](https://github.com/mooreryan/pasv/wiki/A-Simple-Example) for a simple example.
+
+Usage Notes
+-----------
 
 ```  
   pasv [-a aligner] [-p 'alignment params'] [-i 'I/O format string'] \
