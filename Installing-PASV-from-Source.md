@@ -41,3 +41,11 @@ $ ln -s $PWD/pasv $HOME/bin
 ```
 
 to create a symbolic link to the PASV executable.
+
+## Test it out
+
+If you have [GNU Make](https://www.gnu.org/software/make/) installed, you can test out the installation by running the following command from the root of the source directory:
+
+```
+$ make test
+```
