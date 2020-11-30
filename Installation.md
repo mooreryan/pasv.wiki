@@ -1,6 +1,6 @@
 ## Docker
 
-See [Installing-PASV-with-Docker](./Installing-PASV-with-Docker) 
+See [Installing PASV with Docker](./Installing-PASV-with-Docker) 
 
 ## From source
 
