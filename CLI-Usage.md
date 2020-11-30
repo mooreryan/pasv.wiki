@@ -20,12 +20,14 @@
 
   Usage Notes
   -----------
-  
-  pasv [-a aligner] [-p 'alignment params'] [-i 'I/O format string'] \\
-    [-s region_start] [-e region_end] [-o outdir] [-t num cpus] \\
-    [-m min count] \\
-    <-r ref_seqs> <-q query_seqs> \\
+
+```  
+  pasv [-a aligner] [-p 'alignment params'] [-i 'I/O format string'] \
+    [-s region_start] [-e region_end] [-o outdir] [-t num cpus] \
+    [-m min count] \
+    <-r ref_seqs> <-q query_seqs> \
     <pos1 [pos2 ...]>
+```
 
   If you are not interested in a spanning region (aka region of
   interest), do not pass -s and -e or pass: `-s -1 -e -1`.
