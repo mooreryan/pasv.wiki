@@ -1,7 +1,8 @@
-Contents
+## Contents
 
-- [Home](./Home)
-  - [Installation](./Installation)
-    - [Installing PASV with Docker](./Installing-PASV-with-Docker)
-    - [Installing PASV from Source](./Installing-PASV-from-Source)
-  - [References](./References)
+[Home](./Home)
+
+- [Installation](./Installation)
+  - [Installing PASV with Docker](./Installing-PASV-with-Docker)
+  - [Installing PASV from Source](./Installing-PASV-from-Source)
+- [References](./References)
