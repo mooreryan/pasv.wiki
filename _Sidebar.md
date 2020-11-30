@@ -5,4 +5,5 @@
   - [Installing PASV with Docker](./Installing-PASV-with-Docker)
   - [Installing PASV from Source](./Installing-PASV-from-Source)
 - [Using PASV](./CLI-Usage)
+  - [A Simple Example](./A-Simple-Example)
 - [References](./References)
