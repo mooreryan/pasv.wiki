@@ -12,9 +12,11 @@
 
   Here is a quick example of how you might run PASV:
 
-  $ pasv --refs ~/path/to/refs.faa \\
-      --queries ~/path/to/queries.faa \\
+```
+  $ pasv --refs ~/path/to/refs.faa \
+      --queries ~/path/to/queries.faa \
       437 439 441 462
+```
 
   Usage Notes
   -----------
