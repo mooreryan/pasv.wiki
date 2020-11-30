@@ -7,4 +7,5 @@
 - [Using PASV](./CLI-Usage)
   - [A Simple Example](./A-Simple-Example)
   - [Passing Arguments to the MSA Software](./Passing-Arguments-to-the-MSA-Software)
+  - [Using Other MSA Software](./Using-Other-MSA-Software)
 - [References](./References)
