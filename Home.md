@@ -4,7 +4,7 @@
 
 ## Overview
 
-- Post-homology search validation and partitioning of sequences
+- Post-homology search validation and partitioning of specific sequences of interest 
 - An automated pipeline for protein active site validation
 - Combines multiple sequence alignment with expert domain knowledge
 
