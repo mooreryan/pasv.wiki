@@ -18,6 +18,7 @@
       437 439 441 462
 ```
 
+Note that those positions are numbered with respect to the (unaligned) first sequence in the reference set.  
 
 A simple example
 ----------------
