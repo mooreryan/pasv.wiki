@@ -20,10 +20,12 @@
 
 Note that those positions are numbered with respect to the (unaligned) first sequence in the reference set.  
 
-A simple example
-----------------
+Examples
+--------
 
-See [this page](https://github.com/mooreryan/pasv/wiki/A-Simple-Example) for a simple example.
+- See [this page](https://github.com/mooreryan/pasv/wiki/A-Simple-Example) for a simple example.
+- See [this page](./AOX-PTOX-Example) for a more in depth example.  It is the AOX/PTOX example from the manuscript.
+
 
 Passing args to the MSA software
 --------------------------------
