@@ -10,7 +10,7 @@
 
 ## Getting started
 
-Learning how to use a new command line program can be a real challenge!!  I wrote this roadmap to try and give you a little guidance on how to get started using PASV.  There are a lot of pages in the wiki, but if you follow along in this order, I think you be able to get a good feel for the program!
+Learning how to use a new command line program can be a real challenge!!  I wrote this roadmap to try and give you a little guidance on how to get started using PASV.  There are a lot of pages in the wiki, but if you follow along in this order, I think you will be able to get a good feel for the program!
 
 The easiest way to start using PASV is with Docker.  [This page](./Installing-PASV-with-Docker) explains how to get that working.  Alternatively, you can [install from source](./Installing-PASV-from-Source).
 
