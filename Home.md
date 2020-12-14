@@ -10,7 +10,7 @@
 
 ## Getting started
 
-This wiki has some pages that should help you get started using PASV.  
+Learning how to use a new command line program can be a real challenge!!  I wrote this roadmap to try and give you a little guidance on how to get started using PASV.  There are a lot of pages in the wiki, but if you follow along in this order, I think you be able to get a good feel for the program!
 
 The easiest way to start using PASV is with Docker.  [This page](./Installing-PASV-with-Docker) explains how to get that working.  Alternatively, you can [install from source](./Installing-PASV-from-Source).
 
@@ -20,7 +20,7 @@ Once you've gone through the above introductory material, you will probably want
 
 Finally, if you're stuck and need help, [open an issue](https://github.com/mooreryan/pasv/issues) and I will try and clear up any difficulties you're having!
 
-## Example use cases
+## Why you may need PASV
 
 In the manuscipt (in prep.), we used PASV for a couple of different test cases.
 
