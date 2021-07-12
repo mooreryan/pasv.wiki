@@ -24,10 +24,10 @@ or download a release from [here](https://github.com/mooreryan/pasv/releases).
 
 ## Get the needed RubyGems
 
-First make sure you have bundler installed.
+First make sure you have bundler installed.  (Note: As of now, it needs to be `v1.17.3` to match the `Gemfile.lock`.)
 
 ```
-$ gem install bundler
+$ gem install bundler:1.17.3
 ```
 
 Then, `cd` into the `pasv` directory and type `bundle install`, to install the dependencies.
